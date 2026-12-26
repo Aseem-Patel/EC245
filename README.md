@@ -1,4 +1,4 @@
-# EC245 International Financial Institutions & Policy
+# EC245 INTERNATIONAL FINANCIAL INSTITUTIONS & POLICY
 
 University of Essex, Department of Economics, Autumn Term 2026.
 
@@ -14,17 +14,17 @@ This repository holds the lecture slides. Announcements, readings, practice quiz
 
 | Lecture | Topic | Slides |
 | --- | --- | --- |
-| | Introduction to the module | [Slides](introduction/EC245_Introduction.pdf) |
-| 1 | International Macroeconomics - 1 | [Slides](lecture01/EC245_Lecture_01.pdf) |
-| 2 | International Macroeconomics - 2 | [Slides](lecture02/EC245_Lecture_02.pdf) |
-| 3 | Current Accounts - 1 | [Slides](lecture03/EC245_Lecture_03.pdf) |
-| 4 | Fixed Exchange Rates and the Open Economy | [Slides](lecture04/EC245_Lecture_04.pdf) |
-| 5 | International Monetary System (1/2) | [Slides](lecture05/EC245_Lecture_05.pdf) |
-| 6 | International Monetary System (2/2) | [Slides](lecture06/EC245_Lecture_06.pdf) |
-| 7 | Financial Globalisation and Global Imbalances | [Slides](lecture07/EC245_Lecture_07.pdf) |
-| 8 | Currency Crises | [Slides](lecture08/EC245_Lecture_08.pdf) |
-| 9 | The IMF in East Asia, the Euro and Optimum Currency Areas | [Slides](lecture09/EC245_Lecture_09.pdf) |
-| 10 | International Capital Markets and Banking Regulation | [Slides](lecture10/EC245_Lecture_10.pdf) |
+| | INTRODUCTION TO THE MODULE | [Slides](introduction/EC245_Introduction.pdf) |
+| 1 | INTERNATIONAL MACROECONOMICS - 1 | [Slides](lecture01/EC245_Lecture_01.pdf) |
+| 2 | INTERNATIONAL MACROECONOMICS - 2 | [Slides](lecture02/EC245_Lecture_02.pdf) |
+| 3 | CURRENT ACCOUNTS - 1 | [Slides](lecture03/EC245_Lecture_03.pdf) |
+| 4 | FIXED EXCHANGE RATES AND THE OPEN ECONOMY | [Slides](lecture04/EC245_Lecture_04.pdf) |
+| 5 | INTERNATIONAL MONETARY SYSTEM (1/2) | [Slides](lecture05/EC245_Lecture_05.pdf) |
+| 6 | INTERNATIONAL MONETARY SYSTEM (2/2) | [Slides](lecture06/EC245_Lecture_06.pdf) |
+| 7 | FINANCIAL GLOBALISATION AND GLOBAL IMBALANCES | [Slides](lecture07/EC245_Lecture_07.pdf) |
+| 8 | CURRENCY CRISES | [Slides](lecture08/EC245_Lecture_08.pdf) |
+| 9 | THE IMF IN EAST ASIA, THE EURO AND OPTIMUM CURRENCY AREAS | [Slides](lecture09/EC245_Lecture_09.pdf) |
+| 10 | INTERNATIONAL CAPITAL MARKETS AND BANKING REGULATION | [Slides](lecture10/EC245_Lecture_10.pdf) |
 
 Each lecture ends with summary questions on its own material.
 
