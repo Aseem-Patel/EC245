@@ -2,7 +2,7 @@
 
 University of Essex, Department of Economics, Autumn Term 2026.
 
-This repository holds the lecture slides. Announcements, readings, practice quizzes and practice exams are on Moodle.
+This repository holds the lecture slides, and practice quizzes and exams with solutions. Announcements and readings are on Moodle.
 
 | | |
 | --- | --- |
@@ -27,6 +27,18 @@ This repository holds the lecture slides. Announcements, readings, practice quiz
 | 10 | International Capital Markets and Banking Regulation | [Slides](lecture10/EC245_Lecture_10.pdf) |
 
 Each lecture ends with summary questions on its own material.
+
+## Practice quizzes and exams
+
+The quizzes cover Lectures 1 to 5, the exams Lectures 1 to 10. Try each paper before you open its solutions.
+
+| Paper | Questions | Solutions |
+| --- | --- | --- |
+| Practice quiz 1 | [Questions](practice-quizzes/EC245_Practice_Quiz_1.pdf) | [Solutions](practice-quizzes/EC245_Practice_Quiz_1_Solutions.pdf) |
+| Practice quiz 2 | [Questions](practice-quizzes/EC245_Practice_Quiz_2.pdf) | [Solutions](practice-quizzes/EC245_Practice_Quiz_2_Solutions.pdf) |
+| Practice exam 1 | [Questions](practice-exams/EC245_Practice_Exam_1.pdf) | [Solutions](practice-exams/EC245_Practice_Exam_1_Solutions.pdf) |
+| Practice exam 2 | [Questions](practice-exams/EC245_Practice_Exam_2.pdf) | [Solutions](practice-exams/EC245_Practice_Exam_2_Solutions.pdf) |
+| Practice exam 3 | [Questions](practice-exams/EC245_Practice_Exam_3.pdf) | [Solutions](practice-exams/EC245_Practice_Exam_3_Solutions.pdf) |
 
 ## Questions
 
