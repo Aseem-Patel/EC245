@@ -1,4 +1,4 @@
-# EC245: Further reading
+# EC245: Further reading – Not examined
 
 ## Lecture 1: International Macroeconomics - 1
 

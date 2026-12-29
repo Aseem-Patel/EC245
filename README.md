@@ -26,9 +26,7 @@ This repository holds the lecture slides, and practice quizzes and exams with so
 | 9 | The IMF in East Asia, the Euro and Optimum Currency Areas | [Slides](lecture09/EC245_Lecture_09.pdf) |
 | 10 | International Capital Markets and Banking Regulation | [Slides](lecture10/EC245_Lecture_10.pdf) |
 
-Each lecture ends with summary questions on its own material and a slide with the additional reading listed below.
-
-## Additional reading
+## Additional readings – Not examined
 
 ### Lecture 1: International Macroeconomics - 1
 
