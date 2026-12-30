@@ -17,7 +17,7 @@ This repository holds the lecture slides, and practice quizzes and exams with so
 | | Introduction to the module | [Slides](introduction/EC245_Introduction.pdf) |
 | 1 | International Macroeconomics - 1 | [Slides](lecture01/EC245_Lecture_01.pdf) |
 | 2 | International Macroeconomics - 2 | [Slides](lecture02/EC245_Lecture_02.pdf) |
-| 3 | Current Accounts | [Slides](lecture03/EC245_Lecture_03.pdf) · [Interactive page](https://aseem-patel.github.io/EC245/lecture03/EC245_Lecture_03_interactive.html) |
+| 3 | Current Accounts | [Slides](lecture03/EC245_Lecture_03.pdf)<br>[Interactive page](https://aseem-patel.github.io/EC245/lecture03/EC245_Lecture_03_interactive.html) |
 | 4 | Fixed Exchange Rates and the Open Economy | [Slides](lecture04/EC245_Lecture_04.pdf) |
 | 5 | International Monetary System (1/2) | [Slides](lecture05/EC245_Lecture_05.pdf) |
 | 6 | International Monetary System (2/2) | [Slides](lecture06/EC245_Lecture_06.pdf) |
